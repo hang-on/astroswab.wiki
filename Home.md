@@ -9,6 +9,7 @@ TODO
 * Fix swabby sprite aligned to left border when looking left (hitbox relevant)
 * Screen shake when spinner hits ground
 * Reconsider game object getter/setter approach?
+* Fix random-seed so that it is based on user input, i.e. title screen.
 
 
 ***
