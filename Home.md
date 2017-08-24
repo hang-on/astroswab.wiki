@@ -8,6 +8,7 @@ TODO
 * Limit swabby to screen borders
 * Fix swabby sprite aligned to left border when looking left (hitbox relevant)
 * Screen shake when spinner hits ground
+* Reconsider game object getter/setter approach?
 
 
 ***
