@@ -1,8 +1,8 @@
 Welcome to the astroswab wiki!
 
-TODO
+# TODO
 
-* Initialize all game objects from table.
+
 * Eliminate redundancy in level init (game objects)
 * Level struct? - background, music, more..?
 * Limit swabby to screen borders
@@ -11,7 +11,7 @@ TODO
 * Reconsider game object getter/setter approach?
 * Fix random-seed so that it is based on user input, i.e. title screen.
 * Re-organize library structure, split up into themes?
-* 
+* DRY in collision detection (bullets vs. everything).
 
-***
-
+# DONE
+* Initialize all game objects from table.
