@@ -10,8 +10,9 @@ Welcome to the astroswab wiki!
 * Screen shake when spinner hits ground
 * Reconsider game object getter/setter approach?
 * Fix random-seed so that it is based on user input, i.e. title screen.
-* Re-organize library structure, split up into themes?
 * DRY in collision detection (bullets vs. everything).
 
 # DONE
 * Initialize all game objects from table.
+* Re-organize library structure, split up into themes? (game states)
+
