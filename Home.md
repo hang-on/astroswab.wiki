@@ -3,7 +3,6 @@ Welcome to the astroswab wiki!
 # TODO
 
 
-* Eliminate redundancy in level init (game objects)
 * Level struct? - background, music, more..?
 * Limit swabby to screen borders
 * Fix swabby sprite aligned to left border when looking left (hitbox relevant)
@@ -15,4 +14,5 @@ Welcome to the astroswab wiki!
 # DONE
 * Initialize all game objects from table.
 * Re-organize library structure, split up into themes? (game states)
+* Eliminate redundancy in level init (game objects)
 
