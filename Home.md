@@ -6,6 +6,8 @@ Welcome to the astroswab wiki!
 * Fix swabby sprite aligned to left border when looking left (hitbox relevant)
 * Screen shake when spinner hits groundapproach?
 * Fix random-seed so that it is based on user input, i.e. title screen.
+* Optimize collision detection
+* Limit number of 'enemy' objects on screen - i.e. a counter stopping the activation of new stuff.?
 
 # DONE
 * Initialize all game objects from table.
