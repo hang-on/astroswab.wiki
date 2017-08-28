@@ -15,4 +15,8 @@ Welcome to the astroswab wiki!
 * Eliminate redundancy in level init (game objects)
 * DRY in collision detection (bullets vs. everything). > one collision handler, then pointers to objects to load in IY
 * Optimize batch collision to only process active objects?
+
+
+#Notes:
+Collision detection takes 5 lines per object.
 * Reconsider game object getter/setter 
